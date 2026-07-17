@@ -1,3 +1,1 @@
-SELECT FullName ,Salary ,  PhoneNumber
-FROM Employees
-ORDER BY Salary desc;
+EXEC p_GetAllByDepartment_Employees 3;
