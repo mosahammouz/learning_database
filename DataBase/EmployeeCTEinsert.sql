@@ -4,7 +4,7 @@
            FullName,
            Salary,
            Evaluation,
-           PhoneNumber,
+           PhoneNumber,    --EmployeeHistory stuff
            DepartmentId,
            FavoriteColor,
            RecordType
@@ -21,8 +21,8 @@
             'Current Employee'
         FROM Employees
 
-        UNION ALL
-
+        UNION ALL                --- combine 2 SELECTs for the same number of columns and return one table
+                                 -- the result generated ; it will be accessed below (SELECT--- FROM EmployeeCTE)
         SELECT
             Id,
             FullName,
